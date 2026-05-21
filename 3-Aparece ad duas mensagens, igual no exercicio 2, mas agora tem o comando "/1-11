@@ -1,0 +1,127 @@
+1-quando eu digitei o codigo apareceu a mesagem "Olá mundo" no console;
+
+2-quando eu digitei o codigo apareceu o "Olá mundo" novamente, mas, logo em seguida, apareceu a mensagem "Como vai", os dois estavam grudados por conta de nao ter ou um espaço no final ou no começo das frases, ou um comando especifico para separar, ex:"\n";
+
+3-Aparece as duas mensagens, igual no exercicio 2, mas agora tem o comando "\n" no final, que faz o texto seguinte ficar na linha de baixo(nao ficar grudado);
+
+4-Uma das funções da "cadeia" é para o usuario conseguir escrever as letras, como logo em seguida tem o codigo "leia", o progama não vai entender as letras se eu usar o "inteiro","real" por exemplo. O "leia" serve para o usuario escrever seu nome, já o "escreva" serve para o progama escrever o nome digitado;
+
+5-a- Quando o codigo foi inicializado aparceu a mensagem "123     ". b- O codigo da linha 6 e da linha 7 sao diferentes por conta que o segundo tem as aspas("), as aspas faz o porutgol entender que é para escrever oque esta dentro delas;
+                                                         300
+                                                         100+200
+                                                         
+6- ele começa colocando a variável idade, depois ele(codigo) verifica se a idade é maior que 18, se for aparece uma mensagem falando que você é maior de idade
+
+7- programa
+{
+    funcao inicio()
+    {
+        real nota1, nota2, nota3, nota4, media
+
+        escreva("Digite a primeira nota: ")
+        leia(nota1)
+
+        escreva("Digite a segunda nota: ")
+        leia(nota2)
+
+        escreva("Digite a terceira nota: ")
+        leia(nota3)
+
+        escreva("Digite a quarta nota: ")
+        leia(nota4)
+
+        media = (nota1 + nota2 + nota3 + nota4) / 4
+
+        escreva("A média das notas é: ", media)
+    }
+}
+
+8- programa
+{
+    funcao inicio()
+    {
+        cadeia mae, filha, troca
+
+        escreva("Digite o nome da mãe: ")
+        leia(mae)
+
+        escreva("Digite o nome da filha: ")
+        leia(filha)
+
+        // Troca dos valores
+        troca = mae
+        mae = filha
+        filha = troca
+
+        escreva("\nApós a troca:\n")
+        escreva("Mãe: ", mae, "\n")
+        escreva("Filha: ", filha)
+    }
+}
+
+9- programa
+{
+    funcao inicio()
+    {
+        real metros, centimetros
+
+        escreva("Digite o valor em metros: ")
+        leia(metros)
+
+        centimetros = metros * 100
+
+        escreva("Valor em centímetros: ", centimetros)
+    }
+}
+
+10- programa
+{
+    funcao inicio()
+    {
+        real comprimento, largura
+        real area, dobroArea
+
+        escreva("Digite o comprimento do gramado: ")
+        leia(comprimento)
+
+        escreva("Digite a largura do gramado: ")
+        leia(largura)
+
+        area = comprimento * largura
+        dobroArea = area * 2
+
+        escreva("\nÁrea do gramado: ", area)
+        escreva("\nDobro da área: ", dobroArea)
+    }
+}
+
+11- programa
+{
+    funcao inicio()
+    {
+        real peso_de_peixes, excesso, multa
+        real limite
+
+        limite = 50
+
+        escreva("Digite o peso de peixes pescado (kg): ")
+        leia(peso_de_peixes)
+
+        // cálculo do excesso
+        se (peso_de_peixes > limite)
+        {
+            excesso = peso_de_peixes - limite
+            multa = excesso * 4.50
+        }
+        senao
+        {
+            excesso = 0
+            multa = 0
+        }
+
+        escreva("\n--- Resultado ---\n")
+        escreva("Peso pescado: ", peso_de_peixes, " kg\n")
+        escreva("Excesso: ", excesso, " kg\n")
+        escreva("Multa a pagar: R$ ", multa)
+    }
+}
